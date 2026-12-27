@@ -1,0 +1,8 @@
+{
+  "name": "شاهدني — SHAHDNI",
+  "description": "منصة البث العربية الرائدة للأفلام والمسلسلات بجودة سينمائية فائقة وتجربة مشاهدة استثنائية",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
